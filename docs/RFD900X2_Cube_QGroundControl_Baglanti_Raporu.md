@@ -12,7 +12,7 @@ Bu çalışmada RFD900X2 telemetri modemlerinin bilgisayar ve Cube uçuş kontro
 - USB bağlantısı
 - PX4
 - QGroundControl
-- `picocom`
+- picocom
 
 ## 3. Yapılan İşlemler
 
@@ -103,7 +103,7 @@ QGroundControl'ün yalnızca açılması, radyo bağlantısının başarılı ol
 - İkinci RFD900X2 modülü Cube tarafına bağlandı.
 - Son aşamada QGroundControl üzerinden araç bağlantısının kontrol edilmesine geçildi.
 
-## 7. Sonuç
+## 6. Sonuç
 
 RFD900X2 telemetri modülüne USB-seri bağlantı üzerinden erişildi; modül bilgisi ve kalibrasyon durumu kontrol edildi. Cube tarafındaki ikinci radyo modülü bağlandı ve PX4 MAVLink durum bilgileri incelendi. Son aşamada QGroundControl üzerinden araç heartbeat ve telemetri verilerinin doğrulanması hedeflendi.
 
